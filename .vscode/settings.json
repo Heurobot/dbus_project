@@ -1,0 +1,7 @@
+{
+    "files.associations": {
+        "dbus.h": "c",
+        "dbus-address.h": "c",
+        "dbus-bus.h": "c"
+    }
+}
